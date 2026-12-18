@@ -8,7 +8,7 @@
 
 ## 👩‍💻 About Me
 
-- 🔭 Currently working as an **Associate Software Engineer at Paltech**  
+- 🔭 Currently working as an ** Software Engineer at Paltech**  
 - 🌱 Hands-on experience in **Full Stack Development**  
   *(React.js, Next.js, SQL Server, Node.js (Nest.js))*  
 - 🤝 Looking for help with **AI model integration & performance optimization** in production  
@@ -18,7 +18,7 @@
 
 ## 📌 Currently Working On
 - Building scalable full-stack enterprise application (Workforce Management System) using **Next.js + NestJS**
-- Learning Java backend and cloud technologies
+- Learning AI agents 
 
 ---
 
